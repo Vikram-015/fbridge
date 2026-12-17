@@ -5,7 +5,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(({ command }) => {
   return {
-    base: command === 'build' ? '/foodbridge/' : '/',
+    base: command === 'build' ? '/fbridge/' : '/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
