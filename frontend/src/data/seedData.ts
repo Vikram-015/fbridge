@@ -284,7 +284,7 @@ export function createInitialDemoDatabase(): DemoDatabaseState {
     },
     {
       _id: 'usr_vol_01',
-      name: 'Vikram Sharma',
+      name: 'Demo Volunteer',
       email: 'volunteer@example.com',
       demoPassword: DEMO_ACCOUNT_PASSWORD,
       role: 'volunteer',
