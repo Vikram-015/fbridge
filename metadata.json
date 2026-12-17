@@ -1,0 +1,8 @@
+{
+  "name": "FoodBridge",
+  "description": "Food Waste Management and Health-Based Food Redistribution System connecting food donors with NGOs, community kitchens, and volunteers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
