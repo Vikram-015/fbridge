@@ -14,7 +14,7 @@ interface AuthPageProps {
 const DEMO_ACCOUNTS = [
   { label: 'Verified Donor', email: 'donor@example.com', role: 'Donor', note: 'Green Leaf Kitchen' },
   { label: 'Verified NGO (Kitchen)', email: 'ngo@example.com', role: 'NGO', note: 'Seva Senior Care' },
-  { label: 'Verified Volunteer', email: 'volunteer@example.com', role: 'Volunteer', note: 'Vikram Sharma' },
+  { label: 'Verified Volunteer', email: 'volunteer@example.com', role: 'Volunteer', note: 'Demo Volunteer' },
   { label: 'Administrator', email: 'admin@example.com', role: 'Admin', note: 'Platform Oversight' },
   { label: 'NGO (No Kitchen)', email: 'carekitchen@example.com', role: 'NGO', note: 'Tests raw cooking rule' },
   { label: 'Unverified Donor', email: 'newdonor@example.com', role: 'Donor', note: 'Tests verification guard' },
